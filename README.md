@@ -1,21 +1,14 @@
-# Development
+# Email Development
 
-## Emails
+> [!IMPORTANT]
+> This repository has been archived and is no longer maintained.
 
-Emails reading engines are still based on old html rendering technologies.
-divs are not well supported, neither do JavaScript, or new CSS such as flex, media queries, ...
+This documentation has moved to CloudDocs.
 
-Emails should be built using only tables and nested tables to achieve the requested layout.
+Please use the updated Email Development documentation here:
 
-### Safe Fonts
+- [Email Development](https://github.com/angrymonkeycloud/CloudDocs/blob/main/docs/development/email-development.md)
 
-Below are safe fonts to be used within emails.
+---
 
-- Arial
-- Verdana
-- Helvetica
-- Georgia
-- Tahoma
-- Lucida
-- Trebuchet
-- Times New Roman
+This repository remains available only for historical reference.
